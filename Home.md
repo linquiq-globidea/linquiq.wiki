@@ -38,7 +38,7 @@ This project represents _Phase 3_ of **Innovate 2 Grow**'s application **Linquiq
 
 ## Living Project Links
 
-* **Source Repository**: `https://github.com/linquiq-globidea/linquiq/wiki`
+* **Source Repository**: `https://github.com/linquiq-globidea/linquiq`
 * **Forked From**: `https://github.com/DanDan1134/Linquiq`
 * **Team Folder**: [Google Drive Workspace](https://drive.google.com/drive/folders/1iJzVNz1BcC829RwxkrSCusCEc5HjUpkk?usp=sharing)
 * **High-Fidelity Wireframe**: [Figma Project Wireframe](https://www.figma.com/make/jfzhtoo7dXu0sR8utR9oFd/Offline-Event-Networking-App?p=f&t=hMRCiHusIpN2ZhZ9-0&preview-route=%2F%23board )
