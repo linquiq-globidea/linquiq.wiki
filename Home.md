@@ -1,4 +1,4 @@
-# CSE 402 Wiki Home
+# Linquiq Wiki Home (Phase 3)
 
 Welcome to the engineering documentation and technical specifications wiki for `Networking Engagement: Information Capture and Aggregation — Phase 3: Enhanced Capture and Search` for the application Linquiq.
 
@@ -14,7 +14,7 @@ This project represents _Phase 3_ of **Innovate 2 Grow**'s application **Linquiq
 
 ---
 
-## Team Members & Roles
+## Phase 3 Team Members & Roles
 
 | Member | Primary Capstone Roles | GitHub |
 | :--- | :--- | :--- |
